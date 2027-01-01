@@ -32,9 +32,14 @@ I also learned that I can set the logo height separately for desktop and mobile.
 
 ## What I’ll try next
 
-- [1] Test a lighter version of the wolf on dark banners.
-- [2] Add a favicon for the browser tab.
-- [3] Add a few products to the collection and see how the photos, titles, and prices look together.
+[1] Customize buttons and experiment with different styles and hover effects.
+[2] Explore cart settings and understand how the shopping cart works.
+[3] Learn how drawers work and customize their appearance.
+[4] Customize icons to match my store’s overall theme.
+[5] Experiment with input fields, borders, and form styling.
+[6] Understand how popovers and modals work.
+[7] Learn how to display regular prices, discounts, and sale prices.
+[8] Customize product cards and see how different layouts look on desktop and mobile.
 
 ![image alt](https://github.com/colabgautamverma/karvo/blob/33f1265e1606fa6e994ff81a8d8700dae60b72cf/Screenshot%202027-01-01%20141705.png)
 ![image alt](https://github.com/colabgautamverma/karvo/blob/33f1265e1606fa6e994ff81a8d8700dae60b72cf/Screenshot%202027-01-01%20141714.png)
