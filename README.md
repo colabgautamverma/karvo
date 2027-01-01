@@ -35,3 +35,5 @@ I also learned that I can set the logo height separately for desktop and mobile.
 - [1] Test a lighter version of the wolf on dark banners.
 - [2] Add a favicon for the browser tab.
 - [3] Add a few products to the collection and see how the photos, titles, and prices look together.
+
+![image alt]()
