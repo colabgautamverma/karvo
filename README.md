@@ -36,4 +36,8 @@ I also learned that I can set the logo height separately for desktop and mobile.
 - [2] Add a favicon for the browser tab.
 - [3] Add a few products to the collection and see how the photos, titles, and prices look together.
 
-![image alt]()
+![image alt](https://github.com/colabgautamverma/karvo/blob/33f1265e1606fa6e994ff81a8d8700dae60b72cf/Screenshot%202027-01-01%20141705.png)
+![image alt](https://github.com/colabgautamverma/karvo/blob/33f1265e1606fa6e994ff81a8d8700dae60b72cf/Screenshot%202027-01-01%20141714.png)
+![image alt](https://github.com/colabgautamverma/karvo/blob/33f1265e1606fa6e994ff81a8d8700dae60b72cf/Screenshot%202027-01-01%20141724.png)
+![image alt](https://github.com/colabgautamverma/karvo/blob/33f1265e1606fa6e994ff81a8d8700dae60b72cf/Screenshot%202027-01-01%20141748.png)
+![image alt](https://github.com/colabgautamverma/karvo/blob/33f1265e1606fa6e994ff81a8d8700dae60b72cf/Screenshot%202027-01-01%20141803.png)
