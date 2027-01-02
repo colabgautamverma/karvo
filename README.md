@@ -49,3 +49,15 @@ This helped me understand that designing an e-commerce website is not just about
 - Add more products and organize them into collections.
 - Explore product SEO, meta descriptions, and image alt text.
 - Test the complete customer shopping journey from product selection to checkout.
+
+## Day 2 – Shopify Store Screenshots
+
+![Screenshot 1](./pic1.png)
+
+![Screenshot 2](./pic2.png)
+
+![Screenshot 3](./pic3.png)
+
+![Screenshot 4](./pic4.png)
+
+![Screenshot 5](./pic5.png)
