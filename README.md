@@ -62,3 +62,4 @@ This helped me understand that designing an e-commerce website is not just about
 
 ![Screenshot 5](Day2%20Images/pic5.png)
 
+
