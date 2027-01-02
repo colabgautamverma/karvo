@@ -1,4 +1,4 @@
-# Day 2 · Adding products and customizing my Shopify store
+﻿# Day 2 Â· Adding products and customizing my Shopify store
 
 **2 January 2027**
 
@@ -6,28 +6,28 @@ Today, I moved beyond the basic theme design and started building an actual prod
 
 ## What I learned today
 
-- **Badges** — Learned how Sale and Sold Out badges work and how to customize their position, corner radius, colors, font, and text case.
-- **Hero section** — Replaced the default banner with a custom image that matches my store's green and cream color palette.
-- **Navigation** — Changed the navigation menu from Catalog to Product.
-- **Drawers** — Learned how sliding panels are used for shopping carts and mobile navigation.
-- **Product listing** — Created my first product with a title, description, images, and pricing.
-- **Product variants** — Added Olive and Black color options and assigned separate product images to each variant.
-- **Pricing** — Learned the difference between selling price, compare-at price, cost per item, and unit price.
-- **Shipping** — Understood the purpose of shipping weight and package dimensions.
-- **Metafields** — Learned how Shopify stores additional product information through category and product metafields.
-- **Featured collection** — Displayed my first product on the homepage.
-- **Responsive design** — Checked how my homepage and product pages appear on desktop and mobile devices.
+- **Badges** â€” Learned how Sale and Sold Out badges work and how to customize their position, corner radius, colors, font, and text case.
+- **Hero section** â€” Replaced the default banner with a custom image that matches my store's green and cream color palette.
+- **Navigation** â€” Changed the navigation menu from Catalog to Product.
+- **Drawers** â€” Learned how sliding panels are used for shopping carts and mobile navigation.
+- **Product listing** â€” Created my first product with a title, description, images, and pricing.
+- **Product variants** â€” Added Olive and Black color options and assigned separate product images to each variant.
+- **Pricing** â€” Learned the difference between selling price, compare-at price, cost per item, and unit price.
+- **Shipping** â€” Understood the purpose of shipping weight and package dimensions.
+- **Metafields** â€” Learned how Shopify stores additional product information through category and product metafields.
+- **Featured collection** â€” Displayed my first product on the homepage.
+- **Responsive design** â€” Checked how my homepage and product pages appear on desktop and mobile devices.
 
 ## My first product
 
 | Product details | Value |
 |---|---|
 | Product name | Hoodie |
-| Selling price | ₹499 |
-| Compare-at price | ₹999 |
+| Selling price | â‚¹499 |
+| Compare-at price | â‚¹999 |
 | Discount | Approximately 50% |
 | Color variants | Olive and Black |
-| Category | Clothing — Hoodies |
+| Category | Clothing â€” Hoodies |
 
 I also checked how the product image changes when selecting a different color.
 
@@ -50,14 +50,15 @@ This helped me understand that designing an e-commerce website is not just about
 - Explore product SEO, meta descriptions, and image alt text.
 - Test the complete customer shopping journey from product selection to checkout.
 
-## Day 2 – Shopify Store Screenshots
+## Day 2 â€“ Shopify Store Screenshots
 
-![Screenshot 1](./pic1.png)
+![Screenshot 1](Day2%20Images/pic1.png)
 
-![Screenshot 2](./pic2.png)
+![Screenshot 2](Day2%20Images/pic2.png)
 
-![Screenshot 3](./pic3.png)
+![Screenshot 3](Day2%20Images/pic3.png)
 
-![Screenshot 4](./pic4.png)
+![Screenshot 4](Day2%20Images/pic4.png)
 
-![Screenshot 5](./pic5.png)
+![Screenshot 5](Day2%20Images/pic5.png)
+
